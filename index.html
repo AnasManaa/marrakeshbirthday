@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday My Love ❤️</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Crimson Text', serif;
+      background: linear-gradient(135deg, #ffeef2 0%, #fff5f7 25%, #ffe8ec 50%, #ffd6e1 75%, #ffccd5 100%);
+      background-size: 400% 400%;
+      animation: gentleGradient 20s ease infinite;
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    /* Heart pumping shadow background */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: 
+        radial-gradient(circle at 20% 20%, rgba(255, 64, 129, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 30%, rgba(233, 30, 99, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 40% 70%, rgba(255, 64, 129, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 80%, rgba(233, 30, 99, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 10% 60%, rgba(255, 64, 129, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 90% 70%, rgba(233, 30, 99, 0.12) 0%, transparent 50%);
+      animation: heartPulse 4s ease-in-out infinite;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Additional heart shadow layers */
+    body::after {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: 
+        radial-gradient(circle at 30% 40%, rgba(255, 64, 129, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 60% 20%, rgba(233, 30, 99, 0.1) 0%, transparent 40%),
+        radial-gradient(circle at 80% 60%, rgba(255, 64, 129, 0.06) 0%, transparent 40%),
+        radial-gradient(circle at 15% 80%, rgba(233, 30, 99, 0.08) 0%, transparent 40%);
+      animation: heartPulse 4s ease-in-out infinite reverse;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Heart pumping animation */
+    @keyframes heartPulse {
+      0%, 100% {
+        opacity: 0.3;
+        transform: scale(1);
+      }
+      25% {
+        opacity: 0.6;
+        transform: scale(1.1);
+      }
+      50% {
+        opacity: 0.8;
+        transform: scale(1.2);
+      }
+      75% {
+        opacity: 0.6;
+        transform: scale(1.1);
+      }
+    }
+
+    .container {
+      max-width: 950px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Romantic Header */
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      animation: romanticEntrance 3s ease-out;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(15px);
+      border-radius: 25px;
+      padding: 35px 45px;
+      border: 1px solid rgba(255, 192, 203, 0.3);
+      box-shadow: 0 15px 35px rgba(233, 30, 99, 0.15);
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 4.5rem;
+      background: linear-gradient(45deg, #d63384, #e91e63, #f06292, #ff4081);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: romanticGlow 4s ease-in-out infinite alternate;
+      margin-bottom: 15px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-shadow: 0 0 30px rgba(233, 30, 99, 0.3);
+    }
+
+    .subtitle {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.8rem;
+      color: #ad1457;
+      font-weight: 500;
+      text-shadow: 0 2px 15px rgba(173, 20, 87, 0.4);
+      animation: subtleFloat 3s ease-in-out infinite;
+    }
+
+    /* Elegant Note Container - No Lines */
+    .note-container {
+      position: relative;
+      width: 100%;
+      max-width: 700px;
+      margin: 50px 0;
+      padding: 45px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(20px);
+      border-radius: 30px;
+      border: 1px solid rgba(255, 192, 203, 0.2);
+      box-shadow: 
+        0 20px 50px rgba(233, 30, 99, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      animation: noteFloat 3s ease-out;
+      overflow: hidden;
+    }
+
+    .note-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 192, 203, 0.1), transparent);
+      animation: gentleShimmer 4s infinite;
+    }
+
+    .note-content {
+      position: relative;
+      z-index: 5;
+      text-align: center;
+      line-height: 2;
+      color: #4a1f14;
+      font-size: 1.2rem;
+      font-weight: 400;
+      text-shadow: 0 1px 3px rgba(74, 31, 20, 0.1);
+    }
+
+    .note-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.5rem;
+      color: #d63384;
+      margin-bottom: 30px;
+      text-align: center;
+      font-weight: 400;
+      text-shadow: 0 0 20px rgba(233, 30, 99, 0.2);
+      letter-spacing: 2px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .note-title-text {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.5rem;
+      color: #d63384;
+      font-weight: 400;
+      text-shadow: 0 0 20px rgba(233, 30, 99, 0.2);
+      letter-spacing: 2px;
+      margin: 0;
+    }
+
+    .note-title-emojis {
+      font-size: 2.5rem;
+      margin-top: 10px;
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .note-title::before {
+      content: 'Happy Birthday, Marrakech';
+      position: absolute;
+      top: 0;
+      left: 0;
+      background: linear-gradient(45deg, #d63384, #e91e63, #f06292, #ff4081, #ad1457);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: titleShimmer 5s ease-in-out infinite;
+      z-index: 1;
+    }
+
+    .signature {
+      text-align: right;
+      margin-top: 30px;
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.8rem;
+      background: linear-gradient(45deg, #d63384, #e91e63);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 600;
+      text-shadow: 0 0 10px rgba(214, 51, 132, 0.3);
+    }
+
+    /* Enhanced Hearts */
+    .heart {
+      position: absolute;
+      font-size: 28px;
+      opacity: 0;
+      animation: floatHeartsRomantic 15s linear infinite;
+      z-index: 1;
+      filter: drop-shadow(0 0 15px rgba(255, 64, 129, 0.8));
+    }
+
+    /* Animated Falling Roses */
+    .falling-rose {
+      position: absolute;
+      width: 60px;
+      height: 80px;
+      z-index: 2;
+      animation: fallRose 6s linear infinite;
+      filter: 
+        drop-shadow(0 8px 20px rgba(0, 0, 0, 0.4))
+        drop-shadow(0 0 25px rgba(213, 45, 88, 0.6))
+        drop-shadow(0 0 50px rgba(213, 45, 88, 0.3));
+      transform: scale(0.3);
+      opacity: 0;
+    }
+
+    .falling-rose .rose-petals {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .falling-rose .rose-petals > div {
+      background: #d52d58;
+      width: 45px;
+      height: 80px;
+      position: absolute;
+      transition: all 0.5s ease-out;
+      box-shadow: 
+        inset 0 0 10px rgba(255, 255, 255, 0.2),
+        0 0 15px rgba(213, 45, 88, 0.4);
+    }
+
+    .falling-rose .rose-petals > div:nth-child(1) {
+      border-radius: 15px;
+      left: 20px;
+      top: -6px;
+      background: #d52d58;
+    }
+
+    .falling-rose .rose-petals > div:nth-child(2), 
+    .falling-rose .rose-petals > div:nth-child(4), 
+    .falling-rose .rose-petals > div:nth-child(6) {
+      border-radius: 0px 30px 0px 30px;
+      background: #b81b43;
+      left: 0;
+      transform-origin: bottom right;
+    }
+
+    .falling-rose .rose-petals > div:nth-child(3), 
+    .falling-rose .rose-petals > div:nth-child(5), 
+    .falling-rose .rose-petals > div:nth-child(7) {
+      border-radius: 30px 0px 30px 0px;
+      left: 40px;
+      transform-origin: bottom left;
+    }
+
+    .falling-rose .rose-petals > div:nth-child(2) {
+      animation: openRose2 2s ease-in-out;
+      animation-fill-mode: forwards;
+      z-index: 5;
+      background: #9e183a;
+      top: 10px;
+      height: 70px;
+      animation-delay: 0.5s;
+    }
+
+    .falling-rose .rose-petals > div:nth-child(3) {
+      animation: openRose3 2s ease-in-out;
+      animation-fill-mode: forwards;
+      z-index: 4;
+      background: #9e183a;
+      top: 10px;
+      height: 70px;
+      animation-delay: 0.5s;
+    }
+
+    .falling-rose .rose-petals > div:nth-child(4) {
+      animation: openRose4 2s ease-in-out;
+      animation-fill-mode: forwards;
+      z-index: 3;
+      background: #b81b43;
+      top: 5px;
+      height: 75px;
+      animation-delay: 0.5s;
+    }
+
+    .falling-rose .rose-petals > div:nth-child(5) {
+      animation: openRose5 2s ease-in-out;
+      animation-fill-mode: forwards;
+      z-index: 2;
+      background: #b81b43;
+      top: 5px;
+      height: 75px;
+      animation-delay: 0.5s;
+    }
+
+    .falling-rose .rose-petals > div:nth-child(6) {
+      animation: openRose6 2s ease-in-out;
+      animation-fill-mode: forwards;
+      z-index: 1;
+      background: #c9204b;
+      animation-delay: 0.5s;
+    }
+
+    .falling-rose .rose-petals > div:nth-child(7) {
+      animation: openRose7 2s ease-in-out;
+      animation-fill-mode: forwards;
+      z-index: 0;
+      background: #c9204b;
+      animation-delay: 0.5s;
+    }
+
+    .falling-rose .rose-leaves {
+      position: absolute;
+      top: 60px;
+      left: 15px;
+    }
+
+    .falling-rose .rose-leaves > div:nth-child(1) {
+      width: 55px;
+      height: 30px;
+      background: #338f37;
+      position: absolute;
+      top: 60px;
+      left: 15px;
+      border-radius: 100px;
+      box-shadow: 0 0 10px rgba(51, 143, 55, 0.4);
+    }
+
+    .falling-rose .rose-leaves > div:nth-child(2) {
+      width: 6px;
+      height: 230px;
+      border: none;
+      top: 80px;
+      background: #066406;
+      left: 40px;
+      box-shadow: 0 0 8px rgba(6, 100, 6, 0.3);
+    }
+
+    .falling-rose .thorns {
+      position: absolute;
+      top: 100px;
+      left: 10px;
+    }
+
+    .falling-rose .thorns > div {
+      width: 30px;
+      height: 30px;
+      background: #066406;
+      top: 100px;
+      left: 10px;
+    }
+
+    .falling-rose .thorns > div:after {
+      width: 41px;
+      height: 31px;
+      border-radius: 100%;
+      background: transparent;
+      content: "";
+      position: absolute;
+      left: -12px;
+      top: 17px;
+    }
+
+    .falling-rose .thorns > div:before {
+      width: 41px;
+      height: 31px;
+      border-radius: 100%;
+      background: transparent;
+      content: "";
+      position: absolute;
+      left: -11px;
+      top: -11px;
+      z-index: 0;
+    }
+
+    .falling-rose .thorns > div:nth-child(2) {
+      top: 150px;
+      transform: rotate(180deg);
+      left: 45px;
+    }
+
+    .falling-rose .thorns > div:nth-child(3) {
+      top: 180px;
+    }
+
+    .falling-rose .thorns > div:nth-child(4) {
+      top: 220px;
+      transform: rotate(180deg);
+      left: 45px;
+    }
+
+    .falling-rose .sparkles {
+      position: absolute;
+      bottom: -40px;
+    }
+
+    .falling-rose .sparkles > div {
+      width: 4px;
+      height: 4px;
+      border-radius: 100px;
+      background: #ff96c0;
+      box-shadow: 0px 0px 12px 2px #ff4e85;
+      bottom: 0;
+      opacity: 0;
+      animation: sparkle 4s ease-in-out infinite;
+    }
+
+    .falling-rose .sparkles > div:nth-child(1) {
+      left: 60px;
+      animation-delay: 3s;
+    }
+
+    .falling-rose .sparkles > div:nth-child(2) {
+      left: 158px;
+      animation-delay: 2s;
+    }
+
+    .falling-rose .sparkles > div:nth-child(3) {
+      left: -22px;
+      animation-delay: 1s;
+    }
+
+    .falling-rose .sparkles > div:nth-child(4) {
+      left: 10px;
+      animation-delay: 1s;
+    }
+
+    .falling-rose .sparkles > div:nth-child(5) {
+      left: 177px;
+      animation-delay: 3s;
+    }
+
+    .falling-rose .sparkles > div:nth-child(6) {
+      left: -82px;
+      animation-delay: 2s;
+    }
+
+    .falling-rose .sparkles > div:nth-child(7) {
+      left: 45px;
+      animation-delay: 3s;
+    }
+
+    .falling-rose .sparkles > div:nth-child(8) {
+      left: 74px;
+      animation-delay: 3s;
+    }
+
+    .falling-rose .sparkles > div:nth-child(9) {
+      left: -79px;
+      animation-delay: 2s;
+    }
+
+    .falling-rose .sparkles > div:nth-child(10) {
+      left: 100px;
+      animation-delay: 1s;
+    }
+
+    /* Enhanced Rose Animations */
+    @keyframes fallRose {
+      0% {
+        transform: translateY(-150px) translateX(0) rotate(0deg) scale(0.2);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+        transform: translateY(-50px) translateX(0) rotate(0deg) scale(0.3);
+      }
+      100% {
+        transform: translateY(100vh) translateX(0) rotate(360deg) scale(0.2);
+        opacity: 0;
+      }
+    }
+
+    @keyframes sparkle {
+      0% {
+        opacity: 0;
+        transform: scale(0);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(0);
+        bottom: 250px;
+      }
+    }
+
+    @keyframes openRose2 {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(-45deg);
+      }
+    }
+
+    @keyframes openRose3 {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(45deg);
+      }
+    }
+
+    @keyframes openRose4 {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(-30deg);
+      }
+    }
+
+    @keyframes openRose5 {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(30deg);
+      }
+    }
+
+    @keyframes openRose6 {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(-20deg);
+      }
+    }
+
+    @keyframes openRose7 {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(20deg);
+      }
+    }
+
+    /* Romantic Button */
+    .btn {
+      margin-top: 40px;
+      padding: 20px 45px;
+      background: linear-gradient(135deg, #d63384 0%, #e91e63 25%, #f06292 50%, #ff4081 75%, #d63384 100%);
+      background-size: 400% 400%;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.5rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 
+        0 10px 30px rgba(214, 51, 132, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      position: relative;
+      overflow: hidden;
+      text-transform: none;
+      letter-spacing: 1px;
+      animation: buttonGlow 4s ease-in-out infinite;
+    }
+
+    .btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transition: left 0.6s;
+    }
+
+    .btn:hover::before {
+      left: 100%;
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, #e91e63 0%, #f06292 25%, #ff4081 50%, #d63384 75%, #e91e63 100%);
+      transform: translateY(-8px) scale(1.05);
+      box-shadow: 
+        0 20px 40px rgba(214, 51, 132, 0.6),
+        0 0 40px rgba(233, 30, 99, 0.4);
+    }
+
+    .btn:active {
+      transform: translateY(-4px) scale(1.02);
+    }
+
+    /* Enhanced Animations */
+    @keyframes gentleGradient {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    @keyframes floatParticles {
+      0% { transform: translateY(0px) rotate(0deg); opacity: 0.3; }
+      50% { opacity: 0.6; }
+      100% { transform: translateY(-120px) rotate(360deg); opacity: 0.3; }
+    }
+
+    @keyframes romanticEntrance {
+      0% { 
+        opacity: 0; 
+        transform: scale(0.8) translateY(80px); 
+        filter: blur(10px);
+      }
+      100% { 
+        opacity: 1; 
+        transform: scale(1) translateY(0); 
+        filter: blur(0px);
+      }
+    }
+
+    @keyframes romanticGlow {
+      0%, 100% { 
+        background-position: 0% 50%; 
+        text-shadow: 0 0 30px rgba(233, 30, 99, 0.3);
+      }
+      50% { 
+        background-position: 100% 50%; 
+        text-shadow: 0 0 50px rgba(233, 30, 99, 0.6);
+      }
+    }
+
+    @keyframes subtleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @keyframes noteFloat {
+      0% { 
+        transform: translateY(100px) scale(0.9); 
+        opacity: 0; 
+        filter: blur(10px);
+      }
+      100% { 
+        transform: translateY(0) scale(1); 
+        opacity: 1; 
+        filter: blur(0px);
+      }
+    }
+
+    @keyframes gentleShimmer {
+      0% { left: -100%; }
+      100% { left: 100%; }
+    }
+
+    @keyframes titleShimmer {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    @keyframes floatHeartsRomantic {
+      0% { 
+        transform: translateY(0) rotate(0deg) scale(0); 
+        opacity: 0;
+        color: #ff4081;
+      }
+      15% {
+        opacity: 1;
+        transform: scale(1.2);
+      }
+      30% {
+        color: #e91e63;
+        transform: translateY(-25vh) rotate(90deg) scale(1);
+      }
+      60% {
+        color: #d63384;
+        transform: translateY(-60vh) rotate(180deg) scale(1.3);
+      }
+      85% {
+        opacity: 1;
+        color: #ff6b9d;
+      }
+      100% { 
+        transform: translateY(-100vh) rotate(360deg) scale(0); 
+        opacity: 0;
+        color: #ff4081;
+      }
+    }
+
+    @keyframes buttonGlow {
+      0%, 100% { 
+        background-position: 0% 50%; 
+        box-shadow: 
+          0 10px 30px rgba(214, 51, 132, 0.4),
+          inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      }
+      50% { 
+        background-position: 100% 50%; 
+        box-shadow: 
+          0 15px 35px rgba(214, 51, 132, 0.6),
+          inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      }
+    }
+
+    /* Enhanced Responsive Design */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 3.5rem;
+      }
+      
+      .subtitle {
+        font-size: 1.5rem;
+      }
+      
+      .note-content {
+        font-size: 1.1rem;
+      }
+      
+      .note-title {
+        font-size: 2.8rem;
+      }
+      
+      .cake {
+        transform: scale(0.8);
+      }
+      
+      .note-container {
+        padding: 30px;
+      }
+      
+      header {
+        padding: 25px 30px;
+      }
+
+      /* Mobile responsive heart shadows */
+      body::before {
+        background: 
+          radial-gradient(circle at 25% 25%, rgba(255, 64, 129, 0.12) 0%, transparent 40%),
+          radial-gradient(circle at 75% 35%, rgba(233, 30, 99, 0.1) 0%, transparent 40%),
+          radial-gradient(circle at 50% 70%, rgba(255, 64, 129, 0.08) 0%, transparent 40%),
+          radial-gradient(circle at 80% 80%, rgba(233, 30, 99, 0.06) 0%, transparent 40%);
+        animation: heartPulseMobile 3s ease-in-out infinite;
+      }
+
+      body::after {
+        background: 
+          radial-gradient(circle at 40% 50%, rgba(255, 64, 129, 0.06) 0%, transparent 35%),
+          radial-gradient(circle at 70% 25%, rgba(233, 30, 99, 0.08) 0%, transparent 35%),
+          radial-gradient(circle at 20% 75%, rgba(255, 64, 129, 0.05) 0%, transparent 35%);
+        animation: heartPulseMobile 3s ease-in-out infinite reverse;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 3rem;
+      }
+      
+      .cake {
+        transform: scale(0.7);
+      }
+      
+      .note-container {
+        padding: 25px;
+        margin: 30px 0;
+      }
+
+      /* Smaller mobile heart shadows */
+      body::before {
+        background: 
+          radial-gradient(circle at 30% 30%, rgba(255, 64, 129, 0.1) 0%, transparent 35%),
+          radial-gradient(circle at 70% 40%, rgba(233, 30, 99, 0.08) 0%, transparent 35%),
+          radial-gradient(circle at 50% 70%, rgba(255, 64, 129, 0.06) 0%, transparent 35%);
+        animation: heartPulseSmall 2.5s ease-in-out infinite;
+      }
+
+      body::after {
+        background: 
+          radial-gradient(circle at 60% 60%, rgba(255, 64, 129, 0.05) 0%, transparent 30%),
+          radial-gradient(circle at 40% 20%, rgba(233, 30, 99, 0.06) 0%, transparent 30%);
+        animation: heartPulseSmall 2.5s ease-in-out infinite reverse;
+      }
+    }
+
+    /* Mobile heart pulse animations */
+    @keyframes heartPulseMobile {
+      0%, 100% {
+        opacity: 0.2;
+        transform: scale(1);
+      }
+      25% {
+        opacity: 0.4;
+        transform: scale(1.05);
+      }
+      50% {
+        opacity: 0.6;
+        transform: scale(1.1);
+      }
+      75% {
+        opacity: 0.4;
+        transform: scale(1.05);
+      }
+    }
+
+    @keyframes heartPulseSmall {
+      0%, 100% {
+        opacity: 0.15;
+        transform: scale(1);
+      }
+      25% {
+        opacity: 0.3;
+        transform: scale(1.03);
+      }
+      50% {
+        opacity: 0.5;
+        transform: scale(1.08);
+      }
+      75% {
+        opacity: 0.3;
+        transform: scale(1.03);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Happy Birthday My Love ❤️</h1>
+      <p class="subtitle">Celebrating the most wonderful person in my life</p>
+    </header>
+
+    <!-- 
+    autor: Marco Barría 
+    https://twitter.com/marco_bf
+    -->
+
+    <!-- REMOVED: <div class="velas"> and all candle elements -->
+    <!-- REMOVED: <svg id="cake"> and entire SVG cake -->
+
+    <div class="note-container">
+      <h2 class="note-title">
+        <div class="note-title-text">Happy Birthday, Marrakech</div>
+        <div class="note-title-emojis">🎂🎉💖</div>
+      </h2>
+      <div class="note-content">
+        <p>I just want to take a moment to tell you how much you mean to me. You are the most beautiful and perfect person in my eyes, inside and out. Every time I think of you, my heart feels full.</p>
+        
+        <p>I love every second of our time, our memories, and our talks. They mean more to me than I can ever put into words. Thank you for being the amazing woman you are, for standing by me, for supporting me, and for giving me love in a way only you could.</p>
+        
+        <p>You are my everything, and I promise I will always love you, no matter what. One day, I'm truly going to marry you, and that thought makes me the happiest man alive.</p>
+        
+        <p>Happy Birthday, my love. You deserve the world and more💝</p>
+        <p>Happy Birthday, my Marrakech, reminding you, You are mine forever💕🔒</p>
+        
+        <p class="signature">Forever yours💕🔒</p>
+      </div>
+    </div>
+
+    <button class="btn" id="showHearts">
+      <i class="fas fa-heart"></i> Send Love
+    </button>
+  </div>
+
+  <script>
+    // Create floating hearts
+    function createHearts() {
+      const container = document.querySelector('.note-container');
+      const noteRect = container.getBoundingClientRect();
+      
+      for (let i = 0; i < 15; i++) {
+        const heart = document.createElement('div');
+        heart.className = 'heart';
+        heart.innerHTML = '❤️';
+        heart.style.left = Math.random() * noteRect.width + 'px';
+        heart.style.top = noteRect.height + 'px';
+        heart.style.fontSize = (Math.random() * 15 + 15) + 'px';
+        heart.style.animationDuration = (Math.random() * 3 + 5) + 's';
+        heart.style.animationDelay = (Math.random() * 2) + 's';
+        
+        container.appendChild(heart);
+      }
+    }
+
+    // Track active roses
+    let activeRoses = 0;
+    const maxRoses = 6;
+    let rosePositions = []; // Track rose positions to avoid clustering
+
+    // Create falling roses
+    function createFallingRoses() {
+      if (activeRoses >= maxRoses) return;
+      
+      const body = document.body;
+      const rosesToCreate = Math.min(1, maxRoses - activeRoses); // Create only 1 rose at a time
+      
+      for (let i = 0; i < rosesToCreate; i++) {
+        const rose = document.createElement('div');
+        rose.className = 'falling-rose';
+        
+        // Create rose petals
+        const petals = document.createElement('div');
+        petals.className = 'rose-petals';
+        
+        for (let j = 0; j < 7; j++) {
+          const petal = document.createElement('div');
+          petals.appendChild(petal);
+        }
+        
+        // Create rose leaves
+        const leaves = document.createElement('div');
+        leaves.className = 'rose-leaves';
+        for (let k = 0; k < 2; k++) {
+          const leaf = document.createElement('div');
+          leaves.appendChild(leaf);
+        }
+        
+        // Create thorns
+        const thorns = document.createElement('div');
+        thorns.className = 'thorns';
+        for (let l = 0; l < 4; l++) {
+          const thorn = document.createElement('div');
+          thorns.appendChild(thorn);
+        }
+        
+        // Create sparkles
+        const sparkles = document.createElement('div');
+        sparkles.className = 'sparkles';
+        for (let m = 0; m < 10; m++) {
+          const sparkle = document.createElement('div');
+          sparkles.appendChild(sparkle);
+        }
+        
+        rose.appendChild(petals);
+        rose.appendChild(leaves);
+        rose.appendChild(thorns);
+        rose.appendChild(sparkles);
+        
+        // Better spacing - divide screen into sections
+        const screenWidth = window.innerWidth;
+        const sectionWidth = screenWidth / 6; // 6 sections
+        const sectionIndex = Math.floor(Math.random() * 6);
+        const startX = (sectionIndex * sectionWidth) + Math.random() * (sectionWidth - 100);
+        const startY = Math.random() * 300 - 300; // Start from -300px to 0px above viewport
+        
+        rose.style.left = startX + 'px';
+        rose.style.top = startY + 'px';
+        rose.style.animationDuration = (Math.random() * 2 + 4) + 's'; // 4-6 seconds (faster)
+        rose.style.animationDelay = (Math.random() * 1) + 's';
+        
+        body.appendChild(rose);
+        activeRoses++;
+        
+        // Remove rose after animation completes
+        setTimeout(() => {
+          if (rose.parentNode) {
+            rose.parentNode.removeChild(rose);
+            activeRoses--;
+          }
+        }, 8000); // Reduced timeout for faster animation
+      }
+    }
+
+    // Initialize the page
+    document.addEventListener('DOMContentLoaded', function() {
+      // Start creating falling roses with shorter intervals
+      setInterval(createFallingRoses, 2000); // Every 2 seconds
+      
+      const showHeartsBtn = document.getElementById('showHearts');
+      showHeartsBtn.addEventListener('click', function() {
+        createHearts();
+        
+        // Add some sparkle effect
+        showHeartsBtn.innerHTML = '<i class="fas fa-sparkles"></i> Love Sent!';
+        showHeartsBtn.style.background = '#ff4081';
+        
+        setTimeout(() => {
+          showHeartsBtn.innerHTML = '<i class="fas fa-heart"></i> Send More Love';
+          showHeartsBtn.style.background = '#e91e63';
+        }, 2000);
+      });
+    });
+
+    // Make roses responsive to window resize
+    window.addEventListener('resize', function() {
+      document.querySelectorAll('.falling-rose').forEach(rose => {
+        rose.remove();
+        activeRoses--;
+      });
+    });
+  </script>
+</body>
+</html>
